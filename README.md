@@ -1,6 +1,6 @@
 # CogRec
 
-Official implementation of [CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation](https://arxiv.org/abs/2607.24402).
+This repository contains the anonymized implementation of CogRec for double-blind peer review. Author-identifying references and citation metadata are intentionally omitted during the review period.
 
 CogRec is a structure-grounded fast-and-slow reasoning framework for Semantic-ID-based generative recommendation. It augments hierarchical Semantic IDs with intra-layer semantic graphs and item-level neighborhoods, and represents recommendation reasoning with layer-wise SID Routing operations.
 
@@ -24,8 +24,6 @@ Visualization utilities and preference-optimization/GRPO code are not included b
 Python 3.10 and an NVIDIA CUDA environment are recommended. The setup script creates a `torch` Conda environment and installs PyTorch, DeepSpeed, the data-processing dependencies, and vLLM:
 
 ```bash
-git clone https://github.com/caskcsg/CogRec.git
-cd CogRec
 bash setup_env.sh
 conda activate torch
 ```
@@ -185,19 +183,3 @@ Generated data, model checkpoints, logs, figures, and merged model weights are i
 - `model/merged_*_model/`
 - `logs/`
 - `outputs/`
-
-## Citation
-
-If you use CogRec in your research, please cite:
-
-```bibtex
-@misc{liu2026cogrec,
-  title         = {CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation},
-  author        = {Xiang Liu and Jingsong Su and Shuqi Zhao and Pengbo Mo and Yiming Qiu and Huimu Wang and Mingming Li and Jiao Dai and Jizhong Han and Songlin Hu},
-  year          = {2026},
-  eprint        = {2607.24402},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.IR},
-  url           = {https://arxiv.org/abs/2607.24402}
-}
-```
